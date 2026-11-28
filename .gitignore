@@ -1,0 +1,8 @@
+camoufox-profile/
+serve.log
+research/
+*.py
+shots-report.json
+shots-v3.py
+take-shots.py
+V3-NOTES.md
